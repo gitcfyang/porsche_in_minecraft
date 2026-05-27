@@ -1,6 +1,6 @@
 # 🏎️ Porsche in Minecraft · Blender 项目
 
-一辆**拟真保时捷跑车**停放在**Minecraft 方块世界**中，高精度的写实车模与像素风方块场景形成强烈的视觉反差。
+一辆**拟真保时捷赛车**停放在**Minecraft 方块世界**中，高精度的写实车模与像素风方块场景形成强烈的视觉反差。
 
 > 💡 Blender 源文件（`.blend`）位于 `porsche_in_minecraft.zip` 压缩包中，解压即可用 Blender 打开编辑。
 
