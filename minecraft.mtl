@@ -1,0 +1,852 @@
+# Wavefront OBJ material file
+# Contains 73 materials
+
+newmtl grass_block_top
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/grass_block_top_y.png
+map_Kd tex/grass_block_top_y.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl stone
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/stone.png
+map_Kd tex/stone.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl dirt
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/dirt.png
+map_Kd tex/dirt.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl grass_block_side
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/grass_block_side_y.png
+map_Kd tex/grass_block_side_y.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl poppy
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/poppy.png
+map_Kd tex/poppy.png
+map_d tex/poppy.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl dandelion
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/dandelion.png
+map_Kd tex/dandelion.png
+map_d tex/dandelion.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl cobblestone
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/cobblestone.png
+map_Kd tex/cobblestone.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl gravel
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/gravel.png
+map_Kd tex/gravel.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl oak_log
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/oak_log.png
+map_Kd tex/oak_log.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl oak_log_top
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/oak_log_top.png
+map_Kd tex/oak_log_top.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl MWO_chest_top
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/MWO_chest_top.png
+map_Kd tex/MWO_chest_top.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl MWO_chest_side
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/MWO_chest_side.png
+map_Kd tex/MWO_chest_side.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl MWO_chest_front
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/MWO_chest_front.png
+map_Kd tex/MWO_chest_front.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl red_mushroom
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/red_mushroom.png
+map_Kd tex/red_mushroom.png
+map_d tex/red_mushroom.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl brown_mushroom
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+Ke 0.0172133 0.0172133 0.0172133
+# map_Ka tex/brown_mushroom.png
+map_Kd tex/brown_mushroom.png
+map_d tex/brown_mushroom.png
+map_Ke tex/brown_mushroom.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl fire_0
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+Ke 1 1 1
+# map_Ka tex/fire_0.png
+map_Kd tex/fire_0.png
+map_d tex/fire_0.png
+map_Ke tex/fire_0.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl iron_ore
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/iron_ore.png
+map_Kd tex/iron_ore.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl coal_ore
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/coal_ore.png
+map_Kd tex/coal_ore.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl mossy_cobblestone
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/mossy_cobblestone.png
+map_Kd tex/mossy_cobblestone.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl short_grass
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/short_grass_y.png
+map_Kd tex/short_grass_y.png
+map_d tex/short_grass_y.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl oak_leaves
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/oak_leaves_y.png
+map_Kd tex/oak_leaves_y.png
+map_d tex/oak_leaves_y.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl spawner
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/spawner.png
+map_Kd tex/spawner.png
+map_d tex/spawner.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl snow
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/snow.png
+map_Kd tex/snow.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl ice
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0.03 0.03 0.03
+# map_Ka tex/ice.png
+map_Kd tex/ice.png
+map_d tex/ice.png
+# illum 4
+# d 0.613
+# Tr 0.387
+# Tf 0.387 0.387 0.387
+
+newmtl grass_block_snow
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/grass_block_snow.png
+map_Kd tex/grass_block_snow.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl spruce_log
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/spruce_log.png
+map_Kd tex/spruce_log.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl birch_log
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/birch_log.png
+map_Kd tex/birch_log.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl spruce_leaves
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/spruce_leaves_y.png
+map_Kd tex/spruce_leaves_y.png
+map_d tex/spruce_leaves_y.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl vine
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/vine_y.png
+map_Kd tex/vine_y.png
+map_d tex/vine_y.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl lapis_ore
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/lapis_ore.png
+map_Kd tex/lapis_ore.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl emerald_ore
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/emerald_ore.png
+map_Kd tex/emerald_ore.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl acacia_log
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/acacia_log.png
+map_Kd tex/acacia_log.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl birch_log_top
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/birch_log_top.png
+map_Kd tex/birch_log_top.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl spruce_log_top
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/spruce_log_top.png
+map_Kd tex/spruce_log_top.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl birch_leaves
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/birch_leaves_y.png
+map_Kd tex/birch_leaves_y.png
+map_d tex/birch_leaves_y.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl water_still
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0.03 0.03 0.03
+# map_Ka tex/water_still_y.png
+map_Kd tex/water_still_y.png
+map_d tex/water_still_y.png
+# illum 4
+# d 0.535
+# Tr 0.465
+# Tf 0.465 0.465 0.465
+
+newmtl lava_still
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+Ke 1 1 1
+# map_Ka tex/lava_still.png
+map_Kd tex/lava_still.png
+map_Ke tex/lava_still.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl packed_ice
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/packed_ice.png
+map_Kd tex/packed_ice.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl sunflower_back
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/sunflower_back.png
+map_Kd tex/sunflower_back.png
+map_d tex/sunflower_back.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl sunflower_front
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/sunflower_front.png
+map_Kd tex/sunflower_front.png
+map_d tex/sunflower_front.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl sunflower_bottom
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/sunflower_bottom.png
+map_Kd tex/sunflower_bottom.png
+map_d tex/sunflower_bottom.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl sunflower_top
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/sunflower_top.png
+map_Kd tex/sunflower_top.png
+map_d tex/sunflower_top.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl lilac_bottom
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/lilac_bottom.png
+map_Kd tex/lilac_bottom.png
+map_d tex/lilac_bottom.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl lilac_top
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/lilac_top.png
+map_Kd tex/lilac_top.png
+map_d tex/lilac_top.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl tall_grass_bottom
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/tall_grass_bottom_y.png
+map_Kd tex/tall_grass_bottom_y.png
+map_d tex/tall_grass_bottom_y.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl tall_grass_top
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/tall_grass_top_y.png
+map_Kd tex/tall_grass_top_y.png
+map_d tex/tall_grass_top_y.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl rose_bush_bottom
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/rose_bush_bottom.png
+map_Kd tex/rose_bush_bottom.png
+map_d tex/rose_bush_bottom.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl rose_bush_top
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/rose_bush_top.png
+map_Kd tex/rose_bush_top.png
+map_d tex/rose_bush_top.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl azure_bluet
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/azure_bluet.png
+map_Kd tex/azure_bluet.png
+map_d tex/azure_bluet.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl oxeye_daisy
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/oxeye_daisy.png
+map_Kd tex/oxeye_daisy.png
+map_d tex/oxeye_daisy.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl acacia_leaves
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/acacia_leaves_y.png
+map_Kd tex/acacia_leaves_y.png
+map_d tex/acacia_leaves_y.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl acacia_log_top
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/acacia_log_top.png
+map_Kd tex/acacia_log_top.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl andesite
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/andesite.png
+map_Kd tex/andesite.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl diorite
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/diorite.png
+map_Kd tex/diorite.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl granite
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/granite.png
+map_Kd tex/granite.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl MWO_chest_latch
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/MWO_chest_latch.png
+map_Kd tex/MWO_chest_latch.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl water_flow
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0.03 0.03 0.03
+# map_Ka tex/water_flow_y.png
+map_Kd tex/water_flow_y.png
+map_d tex/water_flow_y.png
+# illum 4
+# d 0.535
+# Tr 0.465
+# Tf 0.465 0.465 0.465
+
+newmtl lava_flow
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+Ke 1 1 1
+# map_Ka tex/lava_flow.png
+map_Kd tex/lava_flow.png
+map_Ke tex/lava_flow.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl cornflower
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/cornflower.png
+map_Kd tex/cornflower.png
+map_d tex/cornflower.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl bee_nest_bottom
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/bee_nest_bottom.png
+map_Kd tex/bee_nest_bottom.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl bee_nest_front
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/bee_nest_front.png
+map_Kd tex/bee_nest_front.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl bee_nest_side
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/bee_nest_side.png
+map_Kd tex/bee_nest_side.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl bee_nest_top
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/bee_nest_top.png
+map_Kd tex/bee_nest_top.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl copper_ore
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/copper_ore.png
+map_Kd tex/copper_ore.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl powder_snow
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/powder_snow.png
+map_Kd tex/powder_snow.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl glow_lichen
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+Ke 0.318794 0.318794 0.318794
+# map_Ka tex/glow_lichen.png
+map_Kd tex/glow_lichen.png
+map_d tex/glow_lichen.png
+map_Ke tex/glow_lichen.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl cherry_leaves
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/cherry_leaves.png
+map_Kd tex/cherry_leaves.png
+map_d tex/cherry_leaves.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl cherry_log
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/cherry_log.png
+map_Kd tex/cherry_log.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl cherry_log_top
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/cherry_log_top.png
+map_Kd tex/cherry_log_top.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl pink_petals
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/pink_petals.png
+map_Kd tex/pink_petals.png
+map_d tex/pink_petals.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl pink_petals_stem
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/pink_petals_stem.png
+map_Kd tex/pink_petals_stem.png
+map_d tex/pink_petals_stem.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl bush
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/bush_y.png
+map_Kd tex/bush_y.png
+map_d tex/bush_y.png
+# illum 2
+# d 1
+# Tr 0
+
+newmtl leaf_litter
+# Ns 0
+# Ka 0.2 0.2 0.2
+Kd 1 1 1
+Ks 0 0 0
+# map_Ka tex/leaf_litter_y.png
+map_Kd tex/leaf_litter_y.png
+map_d tex/leaf_litter_y.png
+# illum 2
+# d 1
+# Tr 0
